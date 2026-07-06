@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plano de Captação — Rinaldi Advocacia Pública</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,sans-serif;background:#F2F1EC;color:#141412;min-height:100vh;font-size:15px;line-height:1.6}
+.doc-header{background:#0A1628;color:#fff;padding:48px 56px 40px}
+.doc-eyebrow{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#7A9BC4;margin-bottom:12px}
+.doc-title{font-size:32px;font-weight:700;letter-spacing:-.02em;margin-bottom:8px;line-height:1.2}
+.doc-subtitle{font-size:15px;color:#A8BECE;margin-bottom:28px}
+.doc-meta{display:flex;gap:8px;flex-wrap:wrap}
+.meta-chip{font-size:12px;background:rgba(255,255,255,.08);border:0.5px solid rgba(255,255,255,.15);border-radius:6px;padding:4px 10px;color:#C8D8E8}
+.doc-body{max-width:900px;margin:0 auto;padding:48px 40px 80px}
+@media(max-width:640px){.doc-body{padding:28px 20px 60px}.doc-header{padding:32px 24px 28px}}
+.section{margin-bottom:52px}
+.section-label{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#7A8880;margin-bottom:16px;padding-bottom:8px;border-bottom:0.5px solid #D4D2C8}
+.section-title{font-size:22px;font-weight:700;color:#0A1628;margin-bottom:6px;letter-spacing:-.01em}
+.section-desc{font-size:14px;color:#52504A;margin-bottom:24px;max-width:680px;line-height:1.65}
+.tab-bar{display:flex;gap:8px;margin-bottom:32px;flex-wrap:wrap}
+.tab{font-size:13px;font-weight:500;padding:8px 16px;border-radius:8px;cursor:pointer;border:0.5px solid #C8C6BC;background:#fff;color:#52504A;transition:all .15s}
+.tab.active.l1{background:#0A1628;color:#fff;border-color:#0A1628}
+.tab.active.l2{background:#7B3A10;color:#fff;border-color:#7B3A10}
+.tab:hover:not(.active){background:#ECEAE2}
+.line-panel{display:none}.line-panel.active{display:block}
+.pos-card{border-radius:12px;padding:20px 24px;margin-bottom:20px;border:0.5px solid}
+.pos-card.l1{background:#EBF0F8;border-color:#B0C4DE}
+.pos-card.l2{background:#F7EDDF;border-color:#D4A96A}
+.pos-title{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.pos-card.l1 .pos-title{color:#1E4D8C}
+.pos-card.l2 .pos-title{color:#7B3A10}
+.pos-text{font-size:14px;font-weight:500;line-height:1.6;color:#1A1814}
+.pos-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.pos-tag{font-size:11px;padding:3px 8px;border-radius:6px;font-weight:500}
+.l1 .pos-tag{background:#D0DEF0;color:#1E4D8C}
+.l2 .pos-tag{background:#EDCFAB;color:#7B3A10}
+.pillar{margin-bottom:28px}
+.pillar-header{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.pillar-icon{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0}
+.pillar-icon.organic{background:#EAF3DE;color:#2F7012}
+.pillar-icon.paid{background:#EBF0F8;color:#1E4D8C}
+.pillar-icon.presence{background:#F0EAF7;color:#6B2FA0}
+.pillar-name{font-size:14px;font-weight:600;color:#141412}
+.pillar-sub{font-size:12px;color:#888780}
+.action-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.action-card{background:#fff;border:0.5px solid #D8D6CC;border-radius:10px;padding:14px 16px}
+.action-card.full{grid-column:1/-1}
+.action-channel{font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:#888780;margin-bottom:6px}
+.action-title{font-size:14px;font-weight:600;color:#141412;margin-bottom:8px;line-height:1.4}
+.action-items{list-style:none}
+.action-items li{font-size:13px;color:#52504A;padding:3px 0 3px 14px;position:relative;line-height:1.5}
+.action-items li::before{content:'—';position:absolute;left:0;color:#C8C6BC;font-size:11px;top:4px}
+.action-badge{display:inline-block;font-size:10px;font-weight:600;padding:2px 7px;border-radius:5px;margin-top:8px;margin-right:4px}
+.badge-green{background:#EAF3DE;color:#2F7012}
+.badge-blue{background:#EBF0F8;color:#1E4D8C}
+.badge-amber{background:#F7EDDF;color:#7B3A10}
+.badge-purple{background:#F0EAF7;color:#6B2FA0}
+.owner-e{font-size:10px;font-weight:700;padding:2px 7px;border-radius:5px;background:#E8F0FC;color:#1E4D8C;border:0.5px solid #B0C4DE;margin-top:8px;display:inline-block;margin-right:4px}
+.owner-p{font-size:10px;font-weight:700;padding:2px 7px;border-radius:5px;background:#F7EDDF;color:#7B3A10;border:0.5px solid #D4A96A;margin-top:8px;display:inline-block;margin-right:4px}
+.kw-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.kw{font-size:12px;background:#F2F1EC;border:0.5px solid #D8D6CC;border-radius:6px;padding:3px 8px;color:#52504A}
+.kw.hot{background:#EBF0F8;border-color:#B0C4DE;color:#1E4D8C;font-weight:500}
+.budget-row{display:flex;align-items:center;justify-content:space-between;background:#F2F1EC;border-radius:8px;padding:10px 14px;margin-top:10px;gap:8px;flex-wrap:wrap}
+.budget-label{font-size:12px;color:#888780}
+.budget-val{font-size:14px;font-weight:600;color:#0A1628}
+.edital-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px}
+.edital-item{background:#F2F1EC;border-radius:8px;padding:8px 12px;border:0.5px solid #D8D6CC}
+.edital-org{font-size:12px;font-weight:700;color:#0A1628}
+.edital-scope{font-size:11px;color:#888780;margin-top:2px}
+.edital-action{font-size:11px;color:#1E4D8C;margin-top:4px;font-weight:500}
+.corr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:8px;margin-top:10px}
+.corr-item{background:#F2F1EC;border-radius:8px;padding:8px 12px;border:0.5px solid #D8D6CC}
+.corr-state{font-size:12px;font-weight:700;color:#0A1628}
+.corr-reason{font-size:11px;color:#888780;margin-top:2px}
+.highlight-box{background:#0A1628;color:#fff;border-radius:12px;padding:20px 24px;margin:20px 0}
+.highlight-box p{font-size:14px;color:#C8D8E8;line-height:1.7}
+.highlight-box strong{color:#fff}
+.highlight-box.warning{background:#2A1208}
+.alert-box{background:#FFF8EC;border:0.5px solid #E8C870;border-radius:10px;padding:14px 18px;margin:16px 0}
+.alert-box p{font-size:13px;color:#6B4A0A;line-height:1.65}
+.alert-box strong{color:#4A3000}
+.warn-box{background:#FEF2F2;border:0.5px solid #F5AAAA;border-radius:10px;padding:14px 18px;margin:16px 0}
+.warn-box p{font-size:13px;color:#7A1E1E;line-height:1.65}
+.warn-box strong{color:#5A0E0E}
+.oab-box{background:#F0F7E8;border:0.5px solid #9ACA6A;border-radius:10px;padding:14px 18px;margin:16px 0}
+.oab-box .oab-title{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:#3A6A10;margin-bottom:6px}
+.oab-box p{font-size:13px;color:#2A4A08;line-height:1.65}
+.infra-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.infra-item{background:#fff;border:0.5px solid #D8D6CC;border-radius:10px;padding:14px 16px}
+.infra-tool{font-size:13px;font-weight:600;color:#141412;margin-bottom:4px}
+.infra-desc{font-size:12px;color:#888780;line-height:1.5}
+.infra-cost{font-size:11px;font-weight:600;margin-top:8px;padding:2px 7px;border-radius:5px;display:inline-block}
+.cost-free{background:#EAF3DE;color:#2F7012}
+.cost-paid{background:#F7EDDF;color:#7B3A10}
+.phases{display:flex;flex-direction:column}
+.phase{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:20px 0;border-bottom:0.5px solid #D8D6CC}
+.phase:last-child{border-bottom:none}
+.phase-num{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#888780}
+.phase-period{font-size:22px;font-weight:700;color:#0A1628;line-height:1.1;margin-top:2px}
+.phase-title{font-size:15px;font-weight:600;color:#141412;margin-bottom:8px}
+.phase-items{list-style:none}
+.phase-items li{font-size:13px;color:#52504A;padding:3px 0 3px 16px;position:relative;line-height:1.5}
+.phase-items li::before{content:'✓';position:absolute;left:0;color:#2F7012;font-size:11px;top:4px}
+.phase-items li span.e{color:#1E4D8C;font-weight:600}
+.phase-items li span.p{color:#7B3A10;font-weight:600}
+.kpi-table{width:100%;border-collapse:collapse}
+.kpi-table th{font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:#888780;text-align:left;padding:8px 12px;background:#ECEAE2;border-bottom:0.5px solid #D8D6CC}
+.kpi-table td{font-size:13px;color:#52504A;padding:10px 12px;border-bottom:0.5px solid #E8E6DC;vertical-align:top}
+.kpi-table tr:last-child td{border-bottom:none}
+.kpi-table td:first-child{font-weight:500;color:#141412}
+.roles-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:600px){.roles-grid{grid-template-columns:1fr}.phase{grid-template-columns:80px 1fr}}
+.role-card{background:#fff;border:0.5px solid #D8D6CC;border-radius:12px;padding:18px 20px}
+.role-name{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px;padding-bottom:10px;border-bottom:0.5px solid #E8E6DC}
+.role-card.ewerton .role-name{color:#1E4D8C}
+.role-card.paulo .role-name{color:#7B3A10}
+.role-items{list-style:none}
+.role-items li{font-size:13px;color:#52504A;padding:4px 0 4px 14px;position:relative}
+.role-items li::before{content:'→';position:absolute;left:0;color:#C8C6BC;font-size:11px}
+.divider{height:0.5px;background:#D8D6CC;margin:40px 0}
+.impact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}
+@media(max-width:560px){.impact-grid{grid-template-columns:1fr}}
+.impact-card{border-radius:10px;padding:14px 16px;border:0.5px solid}
+.impact-card.allowed{background:#F0F7E8;border-color:#9ACA6A}
+.impact-card.blocked{background:#FEF2F2;border-color:#F5AAAA}
+.impact-card-title{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-bottom:8px}
+.impact-card.allowed .impact-card-title{color:#2F7012}
+.impact-card.blocked .impact-card-title{color:#A32D2D}
+.impact-list{list-style:none}
+.impact-list li{font-size:13px;padding:3px 0 3px 16px;position:relative;line-height:1.5}
+.impact-card.allowed .impact-list li{color:#2A4A08}
+.impact-card.allowed .impact-list li::before{content:'✓';position:absolute;left:0;color:#2F7012;font-size:11px;top:4px}
+.impact-card.blocked .impact-list li{color:#7A1E1E}
+.impact-card.blocked .impact-list li::before{content:'✕';position:absolute;left:0;color:#A32D2D;font-size:11px;top:4px}
+.legend{display:flex;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.legend-item{display:flex;align-items:center;gap:6px;font-size:12px;color:#52504A}
+.legend-dot{width:10px;height:10px;border-radius:3px}
+.legend-dot.e{background:#E8F0FC;border:0.5px solid #B0C4DE}
+.legend-dot.p{background:#F7EDDF;border:0.5px solid #D4A96A}
+</style>
+</head>
+<body>
+
+<div class="doc-header">
+  <div class="doc-eyebrow">Documento Estratégico Interno</div>
+  <div class="doc-title">Plano de Captação<br>Rinaldi Advocacia Pública</div>
+  <div class="doc-subtitle">Estratégia de geração de leads em conformidade com o Código de Ética da OAB · Modelo 100% inbound digital</div>
+  <div class="doc-meta">
+    <div class="meta-chip">2 linhas de produto</div>
+    <div class="meta-chip">🇧🇷 Nacional · todos os estados</div>
+    <div class="meta-chip">100% inbound digital</div>
+    <div class="meta-chip">Conforme Código de Ética OAB</div>
+  </div>
+</div>
+
+<div class="doc-body">
+
+  <!-- PREMISSAS -->
+  <div class="section">
+    <div class="section-label">Premissas do Projeto</div>
+    <div class="section-title">Limites éticos e divisão de responsabilidades</div>
+    <div class="section-desc">Toda a estratégia opera dentro do Código de Ética e Disciplina da OAB e do Provimento 205/2021. Paulo não participa de nenhuma ação de captação — sua presença no projeto se limita à produção de conteúdo em vídeo, ao operacional jurídico e ao fechamento com o lead qualificado.</div>
+
+    <div class="impact-grid">
+      <div class="impact-card allowed">
+        <div class="impact-card-title">✓ Permitido</div>
+        <ul class="impact-list">
+          <li>Publicidade institucional em meios digitais (Google Ads, Meta Ads)</li>
+          <li>Site, blog, Instagram e Facebook Page do escritório</li>
+          <li>Conteúdo educativo e informativo publicado pelo escritório</li>
+          <li>SEO e artigos de autoridade no blog</li>
+          <li>Presença em diretórios jurídicos (OAB, Jusbrasil, Google Meu Negócio)</li>
+          <li>Paulo como figura pública em vídeos institucionais produzidos por Ewerton</li>
+          <li>Ghostwriting de artigos no LinkedIn sob o nome de Paulo</li>
+        </ul>
+      </div>
+      <div class="impact-card blocked">
+        <div class="impact-card-title">✕ Vedado — fora do plano</div>
+        <ul class="impact-list">
+          <li>Presença física em órgãos ou sedes para abordar potenciais clientes</li>
+          <li>Distribuição de cartões ou material de captação ativa</li>
+          <li>Paulo participar de grupos de Facebook, WhatsApp ou fóruns</li>
+          <li>Paulo cadastrar qualquer perfil nas redes — tudo gerido por Ewerton</li>
+          <li>Parcerias pagas com terceiros por indicação de clientes</li>
+          <li>Uso dos clientes atuais do Paulo como fonte de leads do projeto</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="oab-box">
+      <div class="oab-title">⚠ Ponto a confirmar com a OAB-AM antes de publicar</div>
+      <p>A oferta de "consulta gratuita" como CTA de landing page é área cinza do Provimento 205/2021. Paulo deve confirmar com a OAB-AM se é aceito localmente. Alternativa segura: "Fale com um advogado especialista" ou "Entre em contato" — sem o adjetivo "gratuita".</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- DIVISÃO DE PAPÉIS -->
+  <div class="section">
+    <div class="section-label">Divisão de Responsabilidades</div>
+    <div class="section-title">Quem faz o quê</div>
+    <div class="section-desc">Paulo é a face jurídica do projeto. Ewerton é o motor operacional de marketing. As duas funções não se sobrepõem.</div>
+
+    <div class="legend">
+      <div class="legend-item"><div class="legend-dot e"></div>Ewerton</div>
+      <div class="legend-item"><div class="legend-dot p"></div>Paulo</div>
+    </div>
+
+    <div class="roles-grid">
+      <div class="role-card ewerton">
+        <div class="role-name">Ewerton — Marketing & Operações</div>
+        <ul class="role-items">
+          <li>Gerencia todos os perfis e páginas do escritório (Instagram, Facebook Page, LinkedIn)</li>
+          <li>Cria e agenda todo o conteúdo orgânico</li>
+          <li>Roteiriza os vídeos de Paulo e coordena as gravações</li>
+          <li>Ghostescreve artigos de LinkedIn publicados sob o nome de Paulo</li>
+          <li>Configura e otimiza todas as campanhas de tráfego pago</li>
+          <li>Monitora calendário de editais e ativa campanhas por concurso</li>
+          <li>Gerencia o WhatsApp Business e a triagem de leads</li>
+          <li>Opera o CRM e faz follow-up dos leads</li>
+          <li>Coordena a rede de correspondentes jurídicos</li>
+        </ul>
+      </div>
+      <div class="role-card paulo">
+        <div class="role-name">Paulo — Face Jurídica & Fechamento</div>
+        <ul class="role-items">
+          <li>Grava vídeos institucionais conforme roteiro de Ewerton (sessão única)</li>
+          <li>Revisa e aprova todo o conteúdo antes de publicar</li>
+          <li>Realiza a ligação ou reunião de fechamento com o lead qualificado</li>
+          <li>Elabora a estratégia jurídica e redige as peças</li>
+          <li>Protocola eletronicamente via PJe / e-SAJ</li>
+          <li>Supervisiona a atuação dos correspondentes</li>
+          <li>Confirma com OAB-AM os limites de publicidade permitidos</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- LINHAS -->
+  <div class="section">
+    <div class="section-label">Linhas de Produto</div>
+    <div class="section-title">Selecione a linha</div>
+    <div class="tab-bar">
+      <div class="tab active l1" onclick="switchLine(1)">📋 Linha 1 — Recursos em Concurso (Nacional)</div>
+      <div class="tab l2" onclick="switchLine(2)">⚖️ Linha 2 — Funcionários AADESAM (Manaus)</div>
+    </div>
+
+    <!-- LINHA 1 -->
+    <div class="line-panel active" id="line1">
+
+      <div class="pos-card l1">
+        <div class="pos-title">Posicionamento — Nacional · 100% Remoto</div>
+        <div class="pos-text">O concurseiro eliminado que nos encontra já tomou a decisão mais difícil: não desistir. Nossa função é transformar essa decisão em ação jurídica rápida — qualquer concurso, qualquer estado, 100% digital.</div>
+        <div class="pos-tags">
+          <span class="pos-tag">🇧🇷 Todos os estados</span>
+          <span class="pos-tag">Todos os concursos</span>
+          <span class="pos-tag">100% remoto</span>
+          <span class="pos-tag">Entrada: R$ 800–2.500</span>
+          <span class="pos-tag">Alta urgência do candidato</span>
+          <span class="pos-tag">Sazonal por edital</span>
+        </div>
+      </div>
+
+      <div class="alert-box">
+        <p><strong>Modelo por tipo de concurso:</strong> Federais (PRF, PF, Receita, TCU etc.) — Paulo protocola diretamente via PJe, sem restrição geográfica. Estaduais e municipais — Paulo elabora toda a peça e estratégia; o correspondente local assina e representa presencialmente quando necessário, recebendo 20–30% dos honorários daquela causa.</p>
+      </div>
+
+      <!-- ORGANIC L1 -->
+      <div class="pillar">
+        <div class="pillar-header">
+          <div class="pillar-icon organic">🌱</div>
+          <div><div class="pillar-name">Conteúdo Orgânico</div><div class="pillar-sub">Instagram · TikTok · Blog · YouTube — gerido por Ewerton</div></div>
+        </div>
+        <div class="action-grid">
+          <div class="action-card">
+            <div class="action-channel">Reels + TikTok</div>
+            <div class="action-title">Conteúdo de urgência para candidatos eliminados</div>
+            <ul class="action-items">
+              <li>"Eliminado no psicotécnico? Pode ser ilegal — o que fazer agora"</li>
+              <li>"TAF: o que a banca pode e não pode usar para te reprovar"</li>
+              <li>"Fui preterido por temporário — tenho direito à nomeação?"</li>
+              <li>"Recurso ou ação judicial: como saber qual é o seu caso"</li>
+              <li>"Investigação social: o que não pode te eliminar em concurso nenhum"</li>
+            </ul>
+            <span class="owner-e">Ewerton cria e publica</span>
+            <span class="owner-p">Paulo grava sob roteiro</span>
+            <span class="action-badge badge-green">2–3 vídeos/semana · até 60s</span>
+          </div>
+          <div class="action-card">
+            <div class="action-channel">Instagram — Carrossel</div>
+            <div class="action-title">Educação sobre direitos do candidato</div>
+            <ul class="action-items">
+              <li>"5 situações em que você tem direito a recurso no concurso"</li>
+              <li>"Psicotécnico: critérios subjetivos que nenhuma banca pode usar"</li>
+              <li>"Como funciona um recurso administrativo — passo a passo"</li>
+              <li>"Nomeação fora do prazo de validade: você ainda pode ser chamado?"</li>
+            </ul>
+            <span class="owner-e">Ewerton cria e publica</span>
+            <span class="action-badge badge-green">1 carrossel/semana</span>
+          </div>
+          <div class="action-card">
+            <div class="action-channel">Blog — SEO Nacional</div>
+            <div class="action-title">Captar candidatos que pesquisam no Google após a eliminação</div>
+            <ul class="action-items">
+              <li>"Recurso em concurso público: quando vale a pena e como funciona"</li>
+              <li>"Eliminado no TAF: seus direitos como candidato"</li>
+              <li>"Psicotécnico: critérios ilegais que as bancas usam para eliminar"</li>
+              <li>"Preterição em concurso: como funciona a ação judicial"</li>
+              <li>Posts por edital ativo: "Recurso TAF PRF 2025", "Recurso PF 2025"</li>
+            </ul>
+            <span class="owner-e">Ewerton redige · Paulo revisa e aprova</span>
+            <span class="action-badge badge-green">1 post/quinzena · atualizar por edital</span>
+          </div>
+          <div class="action-card">
+            <div class="action-channel">LinkedIn — Ghostwriting</div>
+            <div class="action-title">Artigos de autoridade publicados no perfil de Paulo</div>
+            <ul class="action-items">
+              <li>Ewerton redige os artigos com base nos temas jurídicos que Paulo define</li>
+              <li>Paulo revisa, aprova e publica no próprio perfil</li>
+              <li>Temas: direitos de candidatos em concursos, recursos administrativos, preterição</li>
+              <li>Frequência: 1 artigo por mês</li>
+            </ul>
+            <span class="owner-e">Ewerton redige</span>
+            <span class="owner-p">Paulo revisa e publica</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PAID L1 -->
+      <div class="pillar">
+        <div class="pillar-header">
+          <div class="pillar-icon paid">📢</div>
+          <div><div class="pillar-name">Tráfego Pago</div><div class="pillar-sub">Google Ads (por edital) · Meta Ads (nacional) — gerido por Ewerton</div></div>
+        </div>
+        <div class="action-grid">
+          <div class="action-card full">
+            <div class="action-channel">Google Ads — Modelo Campanha por Edital</div>
+            <div class="action-title">Ativar quando o edital elimina. Pausar quando encerra. Nunca competir no genérico nacional.</div>
+            <ul class="action-items">
+              <li>Termos genéricos como "advogado concurso público" têm CPC alto e concorrência de escritórios grandes de SP — evitar como campanha permanente</li>
+              <li>Estratégia: Ewerton monitora calendário semanal e ativa campanhas específicas por concurso quando há candidatos sendo eliminados</li>
+              <li>Exemplo: PRF divulga resultado → criar campanha "Recurso TAF PRF 2025" → ativar → pausar após prazo de recurso</li>
+              <li>CPC muito menor, intent máxima — quem pesquisa "recurso TAF PRF" acabou de ser eliminado</li>
+            </ul>
+            <div class="edital-grid">
+              <div class="edital-item"><div class="edital-org">PRF</div><div class="edital-scope">Federal · nacional</div><div class="edital-action">TAF + psicotécnico</div></div>
+              <div class="edital-item"><div class="edital-org">Polícia Federal</div><div class="edital-scope">Federal · nacional</div><div class="edital-action">TAF + psico + inv. social</div></div>
+              <div class="edital-item"><div class="edital-org">Receita Federal</div><div class="edital-scope">Federal · nacional</div><div class="edital-action">Recursos + preterição</div></div>
+              <div class="edital-item"><div class="edital-org">INSS</div><div class="edital-scope">Federal · alto volume</div><div class="edital-action">Preterição + nomeação</div></div>
+              <div class="edital-item"><div class="edital-org">TCU / TCEs</div><div class="edital-scope">Federal + estadual</div><div class="edital-action">Recursos + títulos</div></div>
+              <div class="edital-item"><div class="edital-org">BB / CEF</div><div class="edital-scope">Empresas públicas</div><div class="edital-action">Psicotécnico + inv. social</div></div>
+              <div class="edital-item"><div class="edital-org">PM / PC Estaduais</div><div class="edital-scope">Estadual · por estado</div><div class="edital-action">TAF + psicotécnico</div></div>
+              <div class="edital-item"><div class="edital-org">Prefeituras grandes</div><div class="edital-scope">Municipal</div><div class="edital-action">Preterição + nomeação</div></div>
+            </div>
+            <div style="margin-top:14px">
+              <div style="font-size:11px;font-weight:600;color:#888780;letter-spacing:.07em;text-transform:uppercase;margin-bottom:6px">Keywords baseline (sempre ligadas · verba baixa)</div>
+              <div class="kw-list">
+                <span class="kw">recurso concurso público</span>
+                <span class="kw">advogado concurso público</span>
+                <span class="kw">eliminado concurso o que fazer</span>
+                <span class="kw">recurso TAF concurso</span>
+                <span class="kw">recurso psicotécnico concurso</span>
+                <span class="kw">ação nomeação concurso público</span>
+              </div>
+              <div style="font-size:11px;font-weight:600;color:#888780;letter-spacing:.07em;text-transform:uppercase;margin:10px 0 6px">Keywords por edital ativo (escalar verba)</div>
+              <div class="kw-list">
+                <span class="kw hot">recurso TAF PRF 2025</span>
+                <span class="kw hot">eliminado PRF o que fazer</span>
+                <span class="kw hot">recurso psicotécnico PF 2025</span>
+                <span class="kw hot">advogado concurso [órgão] [ano]</span>
+              </div>
+            </div>
+            <span class="owner-e" style="margin-top:12px">Ewerton configura, monitora e otimiza</span>
+            <div class="budget-row"><span class="budget-label">Sem edital ativo (baseline)</span><span class="budget-val">R$ 15–20 / dia</span></div>
+            <div class="budget-row" style="margin-top:6px"><span class="budget-label">Com edital de alto volume (PRF, PF, INSS)</span><span class="budget-val">R$ 50–80 / dia</span></div>
+          </div>
+          <div class="action-card">
+            <div class="action-channel">Meta Ads — Nacional</div>
+            <div class="action-title">Alcançar concurseiros que ainda não sabem que têm recurso</div>
+            <ul class="action-items">
+              <li>Segmentação nacional por interesse: concursos públicos, CEBRASPE, FGV, Gran, Estratégia</li>
+              <li>Comportamento: seguidores de canais de preparatório</li>
+              <li>Faixa etária: 20–40 anos</li>
+              <li>Criativo: vídeo de Paulo roteirizado por Ewerton</li>
+              <li>Lookalike de convertidos + remarketing de visitantes</li>
+              <li>Obrigatório no criativo: "Atendemos todo o Brasil · 100% remoto"</li>
+            </ul>
+            <span class="owner-e">Ewerton configura e gerencia</span>
+            <div class="budget-row"><span class="budget-label">Verba sugerida</span><span class="budget-val">R$ 30–50 / dia</span></div>
+          </div>
+          <div class="action-card">
+            <div class="action-channel">Landing Page — Linha 1</div>
+            <div class="action-title">Página de conversão do candidato eliminado</div>
+            <ul class="action-items">
+              <li>Headline: "Você foi eliminado injustamente? Atendemos candidatos de todo o Brasil."</li>
+              <li>3 perguntas espelho: TAF / psicotécnico / preterição / investigação social</li>
+              <li>Credenciais de Paulo (ex-TJAM, Auditor, atendimento 100% remoto)</li>
+              <li>Formulário: nome + estado + concurso + etapa de eliminação → WhatsApp</li>
+            </ul>
+            <span class="owner-e">Ewerton constrói e mantém</span>
+            <span class="action-badge badge-blue">URL: rinaldi.adv.br/concurso</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRESENCE L1 -->
+      <div class="pillar">
+        <div class="pillar-header">
+          <div class="pillar-icon presence">🔍</div>
+          <div><div class="pillar-name">Presença digital passiva</div><div class="pillar-sub">Diretórios · Correspondentes — gerido por Ewerton</div></div>
+        </div>
+        <div class="action-grid">
+          <div class="action-card">
+            <div class="action-channel">Diretórios jurídicos</div>
+            <div class="action-title">Encontrabilidade orgânica para quem busca advogado de concurso</div>
+            <ul class="action-items">
+              <li>OAB: perfil completo com especialidade em Direito Público e concursos</li>
+              <li>Jusbrasil: perfil ativo com publicações de peças e artigos</li>
+              <li>Google Meu Negócio: escritório cadastrado com palavras-chave corretas</li>
+              <li>Migalhas / Consultor Jurídico: artigos assinados por Paulo sobre direitos de concurseiros</li>
+            </ul>
+            <span class="owner-e">Ewerton cadastra e mantém</span>
+            <span class="owner-p">Paulo valida o conteúdo</span>
+            <span class="action-badge badge-green">Custo zero · retorno orgânico</span>
+          </div>
+          <div class="action-card full">
+            <div class="action-channel">Rede de Correspondentes</div>
+            <div class="action-title">Viabilizar atendimento em concursos estaduais e municipais de todo o Brasil</div>
+            <ul class="action-items">
+              <li>Paulo elabora 100% da estratégia e peça — correspondente assina e aparece apenas em atos presenciais</li>
+              <li>Remuneração: 20–30% dos honorários daquela causa (pagamento por trabalho jurídico, não por captação)</li>
+              <li>Ewerton mapeia candidatos via LinkedIn, grupos de advogados e diretório OAB por estado</li>
+              <li>Paulo avalia tecnicamente e formaliza o acordo com o correspondente selecionado</li>
+            </ul>
+            <div class="corr-grid">
+              <div class="corr-item"><div class="corr-state">São Paulo</div><div class="corr-reason">Maior volume de concursos municipais do Brasil</div></div>
+              <div class="corr-item"><div class="corr-state">Minas Gerais</div><div class="corr-reason">PM/PC/estaduais de alto volume</div></div>
+              <div class="corr-item"><div class="corr-state">Rio de Janeiro</div><div class="corr-reason">PCRJ, PMRJ, concursos estaduais</div></div>
+              <div class="corr-item"><div class="corr-state">Pará</div><div class="corr-reason">Regional estratégico, proximidade AM</div></div>
+              <div class="corr-item"><div class="corr-state">Brasília / DF</div><div class="corr-reason">PMDF, PCDF — alta concentração</div></div>
+              <div class="corr-item"><div class="corr-state">Rio Grande do Sul</div><div class="corr-reason">BM/PC gaúchas, alto volume de TAF</div></div>
+            </div>
+            <span class="owner-e" style="margin-top:12px">Ewerton mapeia candidatos</span>
+            <span class="owner-p">Paulo avalia e formaliza</span>
+            <span class="action-badge badge-amber" style="margin-top:4px">Mês 1: mapeamento · Mês 2: formalizar 1–2 estados</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="highlight-box warning">
+        <p><strong>Alerta de sazonalidade:</strong> verba de tráfego pago varia com o calendário. Ewerton mantém planilha de editais atualizada toda segunda-feira. Sem edital ativo = baseline + foco em orgânico. Com PRF, PF ou INSS = escalar agressivamente no Google Ads.</p>
+      </div>
+
+    </div>
+
+    <!-- LINHA 2 -->
+    <div class="line-panel" id="line2">
+
+      <div class="pos-card l2">
+        <div class="pos-title">Posicionamento — Manaus · Modelo Inbound</div>
+        <div class="pos-text">O trabalhador da AADESAM é celetista que exerce funções em órgão público sem as proteções de um servidor estatutário. O conteúdo educativo que produzimos cria consciência sobre essa desigualdade — e quem reconhece a própria situação nos encontra.</div>
+        <div class="pos-tags">
+          <span class="pos-tag">100% êxito — sem entrada</span>
+          <span class="pos-tag">R$ 30.000+ por caso</span>
+          <span class="pos-tag">Captação 100% inbound</span>
+          <span class="pos-tag">Paulo: ex-assessor TJAM · convênio ativo AADESAM</span>
+        </div>
+      </div>
+
+      <div class="warn-box">
+        <p><strong>Limitação real desta linha:</strong> sem abordagem ativa e sem clientes existentes como fonte de indicação, o funil depende de o trabalhador perceber o problema e buscar ativamente. O volume inicial será menor e mais lento. A alavancagem vem com o tempo, à medida que o conteúdo ranqueia no Google e Paulo constrói autoridade percebida no tema.</p>
+      </div>
+
+      <!-- ORGANIC L2 -->
+      <div class="pillar">
+        <div class="pillar-header">
+          <div class="pillar-icon organic">🌱</div>
+          <div><div class="pillar-name">Conteúdo Orgânico</div><div class="pillar-sub">Instagram · Blog · LinkedIn · YouTube — gerido por Ewerton</div></div>
+        </div>
+        <div class="action-grid">
+          <div class="action-card">
+            <div class="action-channel">Instagram — Carrossel educativo</div>
+            <div class="action-title">Criar consciência sobre direitos que o trabalhador desconhece</div>
+            <ul class="action-items">
+              <li>"Você é celetista em órgão público? O que isso significa para seus direitos"</li>
+              <li>"FGTS em entidade paraestatal: o que a maioria não verifica"</li>
+              <li>"Celetista vs. estatutário: a diferença que muda tudo nos seus direitos"</li>
+              <li>"Desvio de função: quando você trabalha além do cargo sem receber a diferença"</li>
+              <li>"Insalubridade: como saber se você tem direito ao adicional"</li>
+            </ul>
+            <span class="owner-e">Ewerton cria e publica</span>
+            <span class="action-badge badge-green">1 carrossel/semana</span>
+          </div>
+          <div class="action-card">
+            <div class="action-channel">Reels + YouTube</div>
+            <div class="action-title">Paulo como autoridade — roteiro de Ewerton, gravação de Paulo</div>
+            <ul class="action-items">
+              <li>Versão curta (Reels/TikTok · 30–60s): "Trabalhei no TJAM. Sei como entidades como a AADESAM funcionam por dentro e quais direitos os funcionários deixam de receber."</li>
+              <li>Versão longa (YouTube · 4–6 min): "Seus direitos como celetista em entidade pública no AM"</li>
+              <li>Câmera firme, ambiente sóbrio, sem efeitos — tom institucional</li>
+            </ul>
+            <span class="owner-e">Ewerton roteiriza, edita e publica</span>
+            <span class="owner-p">Paulo grava — sessão única</span>
+          </div>
+          <div class="action-card">
+            <div class="action-channel">Blog — SEO exclusivo AADESAM</div>
+            <div class="action-title">Único conteúdo indexado sobre AADESAM + direitos — zero concorrência</div>
+            <ul class="action-items">
+              <li>Post principal: "Funcionário da AADESAM: seus direitos como celetista em órgão público"</li>
+              <li>Estrutura: o que é a AADESAM, regime CLT, por que isso importa, violações comuns, como funciona o processo</li>
+              <li>Post secundário: "Celetista em entidade paraestatal no Amazonas: seus direitos trabalhistas"</li>
+            </ul>
+            <span class="owner-e">Ewerton redige · Paulo revisa e aprova</span>
+            <span class="action-badge badge-green">Publicar semana 2 · zero concorrência no Google</span>
+          </div>
+          <div class="action-card">
+            <div class="action-channel">LinkedIn — Ghostwriting</div>
+            <div class="action-title">Autoridade de Paulo com tomadores de decisão e formadores de opinião</div>
+            <ul class="action-items">
+              <li>Artigo: "Os principais erros trabalhistas em entidades paraestatais do Amazonas"</li>
+              <li>Conteúdo técnico genuíno, sem mencionar clientes ou casos</li>
+              <li>Ewerton redige com base nas teses que Paulo conhece</li>
+              <li>Paulo revisa, aprova e publica no próprio perfil</li>
+            </ul>
+            <span class="owner-e">Ewerton redige</span>
+            <span class="owner-p">Paulo revisa e publica</span>
+            <span class="action-badge badge-green">1 artigo no mês 1</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PAID L2 -->
+      <div class="pillar">
+        <div class="pillar-header">
+          <div class="pillar-icon paid">📢</div>
+          <div><div class="pillar-name">Tráfego Pago</div><div class="pillar-sub">Google Ads · Meta Ads — Manaus · gerido por Ewerton</div></div>
+        </div>
+        <div class="action-grid">
+          <div class="action-card">
+            <div class="action-channel">Google Ads — Search</div>
+            <div class="action-title">Captar o trabalhador que já pesquisa sobre seus direitos</div>
+            <ul class="action-items">
+              <li>Competição zero = CPC muito baixo</li>
+              <li>Lead de alta qualidade — buscou ativamente pelo nome da instituição</li>
+            </ul>
+            <div class="kw-list">
+              <span class="kw hot">AADESAM direitos trabalhistas</span>
+              <span class="kw hot">funcionário AADESAM advogado</span>
+              <span class="kw">AADESAM FGTS</span>
+              <span class="kw">AADESAM rescisória</span>
+              <span class="kw">celetista órgão público direitos Manaus</span>
+              <span class="kw">entidade paraestatal direitos trabalhistas AM</span>
+            </div>
+            <span class="owner-e">Ewerton configura e gerencia</span>
+            <div class="budget-row"><span class="budget-label">Verba sugerida</span><span class="budget-val">R$ 10–15 / dia</span></div>
+          </div>
+          <div class="action-card">
+            <div class="action-channel">Meta Ads — Manaus</div>
+            <div class="action-title">Conteúdo institucional que cria consciência</div>
+            <ul class="action-items">
+              <li>Segmentação: Manaus · CLT · 25–50 anos</li>
+              <li>Interesse: AADESAM (testar disponibilidade no Ads Manager)</li>
+              <li>Criativo: vídeo educativo de Paulo — sem prometer resultado</li>
+              <li>Mensagem: "Você sabia que como celetista em órgão público você tem direitos específicos que muitas vezes não são cumpridos?"</li>
+              <li>Remarketing para visitantes da landing page</li>
+            </ul>
+            <span class="owner-e">Ewerton configura e gerencia</span>
+            <div class="budget-row"><span class="budget-label">Verba sugerida</span><span class="budget-val">R$ 15–20 / dia</span></div>
+          </div>
+          <div class="action-card">
+            <div class="action-channel">Landing Page — Linha 2</div>
+            <div class="action-title">Página de conversão para trabalhadores da AADESAM</div>
+            <ul class="action-items">
+              <li>Headline: "Você trabalha pela AADESAM? Seus direitos trabalhistas podem estar sendo desrespeitados."</li>
+              <li>3 perguntas espelho: FGTS depositado? Recebe insalubridade? Função exercida = contrato?</li>
+              <li>Credenciais de Paulo — ex-TJAM, conhece a instituição por dentro</li>
+              <li>CTA: confirmar redação com OAB-AM antes de publicar</li>
+              <li>Formulário: nome + tempo de empresa + órgão alocado → WhatsApp</li>
+            </ul>
+            <span class="owner-e">Ewerton constrói e mantém</span>
+            <span class="action-badge badge-blue">URL: rinaldi.adv.br/aadesam</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PRESENCE L2 -->
+      <div class="pillar">
+        <div class="pillar-header">
+          <div class="pillar-icon presence">🔍</div>
+          <div><div class="pillar-name">Presença em comunidades</div><div class="pillar-sub">Facebook Page · Sindicatos via conteúdo — gerido por Ewerton</div></div>
+        </div>
+        <div class="action-grid">
+          <div class="action-card">
+            <div class="action-channel">Facebook Page do escritório</div>
+            <div class="action-title">Ewerton publica conteúdo educativo sobre direitos de celetistas em paraestatais</div>
+            <ul class="action-items">
+              <li>A página do escritório (não o perfil pessoal do Paulo) pode compartilhar conteúdo em grupos públicos de trabalhadores do AM</li>
+              <li>Formato: artigos e vídeos educativos — nunca convite direto para contato</li>
+              <li>Ao aparecer consistentemente com conteúdo relevante, o trabalhador que tem o problema vai procurar o perfil e entrar em contato</li>
+              <li>Confirmar com Paulo se essa prática está dentro do Provimento 205/2021 antes de implementar</li>
+            </ul>
+            <span class="owner-e">Ewerton gerencia inteiramente</span>
+            <span class="action-badge badge-purple">Conteúdo educativo — nunca captação direta</span>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="highlight-box">
+        <p><strong>Script de triagem inicial (Ewerton — para leads recebidos no WhatsApp):</strong> "Olá! Você entrou em contato sobre seus direitos como funcionário da AADESAM. Para que o Dr. Paulo possa avaliar o seu caso, me conta: há quanto tempo você está na agência e em qual órgão está alocado?" — Coletar em seguida: função exercida vs. função do contrato, se o FGTS está sendo depositado regularmente, se recebe adicional de insalubridade, histórico de horas extras. Esses dados qualificam o caso antes de envolver Paulo.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- INFRAESTRUTURA -->
+  <div class="section">
+    <div class="section-label">Infraestrutura</div>
+    <div class="section-title">Ferramentas — todas sob gestão de Ewerton</div>
+    <div class="infra-grid">
+      <div class="infra-item">
+        <div class="infra-tool">WhatsApp Business</div>
+        <div class="infra-desc">Triagem automática. Coleta estado + concurso (L1) ou tempo de empresa + órgão (L2) antes de Ewerton entrar na conversa.</div>
+        <span class="infra-cost cost-free">Gratuito</span>
+      </div>
+      <div class="infra-item">
+        <div class="infra-tool">Landing Pages (2)</div>
+        <div class="infra-desc">Uma por linha. WordPress do site ou Elementor. URL limpa, CTA único, formulário que vai ao WhatsApp.</div>
+        <span class="infra-cost cost-free">Sem custo adicional</span>
+      </div>
+      <div class="infra-item">
+        <div class="infra-tool">Planilha de Editais</div>
+        <div class="infra-desc">Paulo monitora e atualiza: QConcursos, Estratégia, Gran. Define quando Ewerton deve escalar ou reduzir verba de Google Ads.</div>
+        <span class="infra-cost cost-free">Google Sheets — gratuito</span>
+      </div>
+      <div class="infra-item">
+        <div class="infra-tool">CRM simples</div>
+        <div class="infra-desc">Pipeline: Lead → Qualificado → Com Paulo → Proposta → Fechado. Separado por linha. Ewerton alimenta diariamente.</div>
+        <span class="infra-cost cost-free">Trello ou HubSpot Free</span>
+      </div>
+      <div class="infra-item">
+        <div class="infra-tool">Google Ads</div>
+        <div class="infra-desc">Campanhas por edital (L1) e AADESAM (L2). Conta no nome do escritório. Ewerton configura e otimiza.</div>
+        <span class="infra-cost cost-paid">Verba variável por edital</span>
+      </div>
+      <div class="infra-item">
+        <div class="infra-tool">Meta Business Suite</div>
+        <div class="infra-desc">Gestão de anúncios e agendamento de posts. Pixel instalado nas landing pages. Ewerton gerencia tudo.</div>
+        <span class="infra-cost cost-free">Gratuito (verba de mídia à parte)</span>
+      </div>
+      <div class="infra-item">
+        <div class="infra-tool">ZapSign ou Clicksign</div>
+        <div class="infra-desc">Assinatura digital de contrato de honorários. Cliente de qualquer estado assina pelo celular.</div>
+        <span class="infra-cost cost-paid">~ R$ 60–90 / mês</span>
+      </div>
+      <div class="infra-item">
+        <div class="infra-tool">Canva Pro</div>
+        <div class="infra-desc">Criação de carrosséis, criativos de anúncio e identidade visual. Ewerton cria, Paulo aprova antes da publicação.</div>
+        <span class="infra-cost cost-paid">~ R$ 55 / mês</span>
+      </div>
+    </div>
+  </div>
+
+
+
+</div>
+
+<script>
+function switchLine(n){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active','l1','l2'));
+  document.querySelectorAll('.line-panel').forEach(p=>p.classList.remove('active'));
+  const tabs=document.querySelectorAll('.tab');
+  tabs[n-1].classList.add('active','l'+n);
+  document.getElementById('line'+n).classList.add('active');
+}
+</script>
+</body>
+</html>
